@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.out
+tech_inspection
+.vs/
+.vscode/
+.idea/
+*.user
